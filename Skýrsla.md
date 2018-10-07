@@ -16,3 +16,5 @@ https://unity3d.com/learn/tutorials/projects/2d-ufo-tutorial/picking-collectable
 
 https://unity3d.com/learn/tutorials/projects/2d-ufo-tutorial/counting-collectables-and-displaying-score
 
+https://youtu.be/HMZnSZswTmU
+
